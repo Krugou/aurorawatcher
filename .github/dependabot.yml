@@ -5,7 +5,9 @@ updates:
   # NPM dependencies
   # ------------------------
   - package-ecosystem: 'npm'
-    directory: '/'
+    directories:
+      - '/'
+      - '/web'
     schedule:
       interval: 'daily'
       time: '07:00'
@@ -32,6 +34,8 @@ updates:
       interval: 'daily'
       time: '07:00'
       timezone: 'UTC'
+
+    open-pull-requests-limit: 10
 
     groups:
       minor-and-patch:
