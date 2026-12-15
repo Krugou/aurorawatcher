@@ -6,21 +6,20 @@ on:
   workflow_dispatch: # Allow manual trigger
 
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
+# Never run two bot passes at once (they would race on the image/gallery pushes).
+# The deploy job additionally joins the shared 'pages' group used by pipeline.yml.
 concurrency:
-  group: pages
+  group: night-watchman
   cancel-in-progress: false
 
 jobs:
   patrolling-the-sky:
     name: 🔭 Patrolling-the-Sky
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: write # commit image history and gallery data
     steps:
       - name: Checkout code
         uses: actions/checkout@v7
@@ -96,6 +95,20 @@ jobs:
         with:
           path: ./web/dist
 
+  publishing-the-gallery:
+    name: 🚀 Publishing-the-Gallery
+    needs: patrolling-the-sky
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy refreshed gallery to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5

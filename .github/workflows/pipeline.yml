@@ -7,16 +7,16 @@ on:
     branches: [main]
   workflow_dispatch:
 
+# Read-only by default; jobs that deploy or release ask for more themselves.
 permissions:
-  contents: write # for semantic-release & checkout
-  pages: write # for gh-pages
-  id-token: write # for oidc
-  issues: write # for semantic-release
-  pull-requests: write # for semantic-release
+  contents: read
 
+# One group per branch/PR. Superseded PR runs are cancelled; main runs are never
+# cut off mid-deploy or mid-release. Deploys share the 'pages' group (job level)
+# with the scheduled bot so they queue instead of cancelling each other.
 concurrency:
-  group: 'pages'
-  cancel-in-progress: true
+  group: pipeline-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   staring-at-the-stars:
@@ -167,6 +167,12 @@ jobs:
     name: 🚀 Beaming-to-Satellites
     needs: staring-at-the-stars
     if: github.ref == 'refs/heads/main'
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -186,6 +192,10 @@ jobs:
     name: 📢 Universal-Broadcast
     needs: [staring-at-the-stars, polishing-the-robot, beaming-to-satellites]
     if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write # tags, changelog commit
+      issues: write # release comments
+      pull-requests: write # release comments
     runs-on: ubuntu-latest
     steps:
       - name: Retrieving Master Copies
