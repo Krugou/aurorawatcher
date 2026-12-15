@@ -137,3 +137,9 @@ dist
 output/playwright/
 .playwright-cli/
 .lighthouseci
+
+# Generated test and dev output
+playwright-report/
+test-results/
+web/dev-dist/
+web/violations.json
