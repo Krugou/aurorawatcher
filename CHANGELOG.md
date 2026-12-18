@@ -1,3 +1,18 @@
+# [1.32.0](https://github.com/Krugou/aurorawatcher/compare/v1.31.1...v1.32.0) (2026-12-18)
+
+### Bug Fixes
+
+* **ci:** run release job on Node 26 for semantic-release 26 ([b04ac37](https://github.com/Krugou/aurorawatcher/commit/b04ac37efab0a6d85056888d9e06c300cb6958a9))
+* **ci:** skip husky hooks in the release job ([aeb1bbe](https://github.com/Krugou/aurorawatcher/commit/aeb1bbe025b654429329471cdcb85ec958fd48f4))
+* **ci:** skip pre-push hook in bot push steps ([a347512](https://github.com/Krugou/aurorawatcher/commit/a347512d0ba0287280112ae263cd2436d2a15354))
+* correct station marker coordinates (Muonio, Pello and others) ([f52748e](https://github.com/Krugou/aurorawatcher/commit/f52748e45a41649d2278b246dd421f1ff8b34c8c))
+
+### Features
+
+* configurable PWA push notifications per station and level ([7d4d7b4](https://github.com/Krugou/aurorawatcher/commit/7d4d7b45b5e57f5dff85689fdfcc6b2c5b236213))
+* quick view showing verdict, active stations and cameras only when active ([2c0b3cc](https://github.com/Krugou/aurorawatcher/commit/2c0b3cceb111580c4b6799003f508689ef68c173))
+* **web:** unified local verdict, best-time timeline, station feed and CI coverage ([244f9b3](https://github.com/Krugou/aurorawatcher/commit/244f9b3e230bde8156aacffc5e51c834451509ae))
+
 ## [1.31.1](https://github.com/Krugou/aurorawatcher/compare/v1.31.0...v1.31.1) (2026-10-31)
 
 ### Bug Fixes
