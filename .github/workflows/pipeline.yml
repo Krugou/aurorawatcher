@@ -205,7 +205,7 @@ jobs:
       - name: Preparing the Press Room
         uses: actions/setup-node@v7
         with:
-          node-version: '22'
+          node-version: '26' # semantic-release 26 requires Node >=26.13
           cache: 'npm'
       - name: Hiring Reporters
         run: npm ci
