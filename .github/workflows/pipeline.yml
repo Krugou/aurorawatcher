@@ -212,6 +212,7 @@ jobs:
       - name: Breaking News (Release)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HUSKY: '0' # skip local git hooks (pre-push e2e) on the changelog push
         run: npx semantic-release
 
       - name: Galaxy News Network
