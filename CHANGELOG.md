@@ -1,3 +1,9 @@
+# [1.33.0](https://github.com/Krugou/aurorawatcher/compare/v1.32.0...v1.33.0) (2026-12-18)
+
+### Features
+
+* **web:** switch sans-serif font from Inter to Mona Sans ([476832e](https://github.com/Krugou/aurorawatcher/commit/476832e2294b74d34ad558d7aa4b18fd1c0862b9))
+
 # [1.32.0](https://github.com/Krugou/aurorawatcher/compare/v1.31.1...v1.32.0) (2026-12-18)
 
 ### Bug Fixes
