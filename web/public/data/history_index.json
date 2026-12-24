@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798076020798,
+  "lastUpdated": 1798076844532,
   "entries": [
     {
       "timestamp": 1795500000000,
@@ -26069,6 +26069,24 @@
       "timestamp": 1798075800000,
       "camId": "auroraData",
       "filename": "history/auroraData_20261224_0130.webp",
+      "cloudScore": 0
+    },
+    {
+      "timestamp": 1798076700000,
+      "camId": "muonio",
+      "filename": "history/muonio_20261224_0145.webp",
+      "cloudScore": 18
+    },
+    {
+      "timestamp": 1798076700000,
+      "camId": "metsahovi",
+      "filename": "history/metsahovi_20261224_0145.webp",
+      "cloudScore": 21
+    },
+    {
+      "timestamp": 1798076700000,
+      "camId": "auroraData",
+      "filename": "history/auroraData_20261224_0145.webp",
       "cloudScore": 0
     }
   ]
