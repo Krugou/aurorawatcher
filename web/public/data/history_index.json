@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798470261722,
+  "lastUpdated": 1798471048784,
   "entries": [
     {
       "timestamp": 1795896000000,
@@ -34475,6 +34475,36 @@
       "timestamp": 1798470000000,
       "camId": "auroraData",
       "filename": "history/auroraData_20261228_1500.webp",
+      "cloudScore": 0
+    },
+    {
+      "timestamp": 1798470900000,
+      "camId": "muonio",
+      "filename": "history/muonio_20261228_1515.webp",
+      "cloudScore": 18
+    },
+    {
+      "timestamp": 1798470900000,
+      "camId": "nyrola",
+      "filename": "history/nyrola_20261228_1515.webp",
+      "cloudScore": 25
+    },
+    {
+      "timestamp": 1798470900000,
+      "camId": "hankasalmi",
+      "filename": "history/hankasalmi_20261228_1515.webp",
+      "cloudScore": 34
+    },
+    {
+      "timestamp": 1798470900000,
+      "camId": "metsahovi",
+      "filename": "history/metsahovi_20261228_1515.webp",
+      "cloudScore": 0
+    },
+    {
+      "timestamp": 1798470900000,
+      "camId": "auroraData",
+      "filename": "history/auroraData_20261228_1515.webp",
       "cloudScore": 0
     }
   ]
