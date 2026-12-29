@@ -49,3 +49,4 @@ updates:
       major:
         update-types:
           - 'major'
+# Trigger Dependabot run
