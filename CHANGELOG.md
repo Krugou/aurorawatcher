@@ -1,3 +1,9 @@
+# [1.34.0](https://github.com/Krugou/aurorawatcher/compare/v1.33.0...v1.34.0) (2026-12-31)
+
+### Features
+
+* show the released version on the page ([8d3dee8](https://github.com/Krugou/aurorawatcher/commit/8d3dee826aa3783fa8c8dd9133b2ae7d2dce6224))
+
 # [1.33.0](https://github.com/Krugou/aurorawatcher/compare/v1.32.0...v1.33.0) (2026-12-18)
 
 ### Features
