@@ -1,3 +1,9 @@
+## [1.34.2](https://github.com/Krugou/aurorawatcher/compare/v1.34.1...v1.34.2) (2026-12-31)
+
+### Bug Fixes
+
+* point the footer link at the right repository ([c885b49](https://github.com/Krugou/aurorawatcher/commit/c885b49eb25006513ee86a9a70e61f6b8db1d900))
+
 ## [1.34.1](https://github.com/Krugou/aurorawatcher/compare/v1.34.0...v1.34.1) (2026-12-31)
 
 ### Bug Fixes
