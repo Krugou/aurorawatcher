@@ -1,12 +1,24 @@
+import { readFileSync } from 'node:fs';
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
+/** Puts the version of the newest release, kept in the root package.json, on the page. */
+const showVersion = () => ({
+  name: 'show-version',
+  transformIndexHtml: (html: string) =>
+    html.replace(
+      /(<small data-version[^>]*>)/,
+      `$1v${JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8')).version}`,
+    ),
+});
+
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
   plugins: [
     react(),
+    showVersion(),
     tailwindcss(),
     VitePWA({
       strategies: 'injectManifest',
