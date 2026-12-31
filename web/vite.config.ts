@@ -9,7 +9,7 @@ const showVersion = () => ({
   name: 'show-version',
   transformIndexHtml: (html: string) =>
     html.replace(
-      /(<small data-version[^>]*>)/,
+      /(<small\s+data-version[^>]*>)/,
       `$1v${JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8')).version}`,
     ),
 });
