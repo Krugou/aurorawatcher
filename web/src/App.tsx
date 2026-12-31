@@ -278,7 +278,7 @@ const AppContent = () => {
           </div>
           <div className="flex justify-center">
             <a
-              href="https://github.com/moxch/aurorawatcher"
+              href="https://github.com/Krugou/aurorawatcher"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-aurora-teal transition-colors flex items-center gap-2"
