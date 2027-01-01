@@ -1,3 +1,9 @@
+# [1.36.0](https://github.com/Krugou/aurorawatcher/compare/v1.35.0...v1.36.0) (2027-01-01)
+
+### Features
+
+* use krugou-style colors and Mona Sans ([59fedc7](https://github.com/Krugou/aurorawatcher/commit/59fedc7f5c25192b50790106cf1e21dfe82ee433))
+
 # [1.35.0](https://github.com/Krugou/aurorawatcher/compare/v1.34.2...v1.35.0) (2027-01-01)
 
 ### Features
