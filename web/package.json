@@ -45,7 +45,7 @@
     "globals": "^17.15.1",
     "jsdom": "^31.3.0",
     "krugou-style": "github:Krugou/krugou-style#semver:^2",
-    "oxlint": "^1.99.0",
+    "oxlint": "^1.100.0",
     "prettier": "^3.10.3",
     "start-server-and-test": "^3.0.13",
     "typescript": "^7.1.2",
