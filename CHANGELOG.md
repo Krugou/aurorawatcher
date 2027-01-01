@@ -1,3 +1,9 @@
+# [1.35.0](https://github.com/Krugou/aurorawatcher/compare/v1.34.2...v1.35.0) (2027-01-01)
+
+### Features
+
+* count visits and where they came from ([c9c0235](https://github.com/Krugou/aurorawatcher/commit/c9c0235975bbc4bce0bcdca19eca14840548964b))
+
 ## [1.34.2](https://github.com/Krugou/aurorawatcher/compare/v1.34.1...v1.34.2) (2026-12-31)
 
 ### Bug Fixes
