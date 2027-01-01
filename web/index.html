@@ -66,5 +66,30 @@
         pointer-events: none;
       "
     ></small>
+    <script data-krugou-ref>
+      (function () {
+        if (!/^https?:$/.test(location.protocol)) return;
+        var u = new URL(location.href),
+          s = u.searchParams.get('ref');
+        if (!s) {
+          if (
+            document.referrer ||
+            ['utm_source', 'src', 'source'].some(function (k) {
+              return u.searchParams.get(k);
+            })
+          )
+            return;
+          s = 'directlink';
+          u.searchParams.set('ref', s);
+          history.replaceState(history.state, '', u);
+        }
+        window.goatcounter = Object.assign(window.goatcounter || {}, { referrer: s });
+      })();
+    </script>
+    <script
+      data-goatcounter="https://krugou.goatcounter.com/count"
+      async
+      src="//gc.zgo.at/count.js"
+    ></script>
   </body>
 </html>
