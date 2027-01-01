@@ -100,7 +100,7 @@ export const AuroraGallery = () => {
           {sortedEntries.map((entry) => (
             <article
               key={`${entry.camId}:${entry.timestamp}`}
-              className="group overflow-hidden rounded-2xl border border-white/10 bg-[#111319] transition duration-300 hover:-translate-y-1 hover:border-aurora-teal/35 hover:shadow-[0_18px_45px_rgba(0,0,0,0.35)]"
+              className="group overflow-hidden rounded-2xl border border-white/10 bg-[#0c1323] transition duration-300 hover:-translate-y-1 hover:border-aurora-teal/35 hover:shadow-[0_18px_45px_rgba(0,0,0,0.35)]"
             >
               <div className="relative aspect-[4/3] overflow-hidden bg-black/50">
                 <img

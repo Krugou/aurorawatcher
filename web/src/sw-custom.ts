@@ -55,7 +55,7 @@ async function loadPrefs(): Promise<NotifyPrefs> {
 }
 
 const FEED_COLORS = {
-  QUIET: '#D7D7D7',
+  QUIET: '#d4d7e6',
   LOW: '#66CCEE',
   MODERATE: '#228833',
   HIGH: '#EE6677',

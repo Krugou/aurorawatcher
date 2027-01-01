@@ -181,7 +181,7 @@ export const LocalData = ({
         <p className="text-white/60 font-mono text-sm mb-6 max-w-md">{t('local.prompt')}</p>
         <button
           onClick={requestLocation}
-          className="bg-gradient-to-r from-aurora-teal to-aurora-blue text-white px-8 py-3 font-semibold font-mono rounded-xl hover:shadow-[0_0_25px_rgba(0,212,170,0.3)] transition-all duration-300"
+          className="bg-gradient-to-r from-aurora-teal to-aurora-blue text-white px-8 py-3 font-semibold font-mono rounded-xl hover:shadow-[0_0_25px_rgba(141,136,229,0.3)] transition-all duration-300"
         >
           {t('local.button')}
         </button>

@@ -89,7 +89,7 @@ export const ObservatoryCard = ({ id, loc, timestamp }: ObservatoryCardProps) =>
             onClick={() => {
               Analytics.trackStationInteraction(id, 'view_history');
             }}
-            className="flex items-center gap-2 px-3 py-2 bg-aurora-teal/10 border border-aurora-teal/30 rounded-lg text-aurora-teal font-medium font-mono text-xs hover:bg-aurora-teal/20 hover:shadow-[0_0_12px_rgba(0,212,170,0.15)] transition-all duration-300"
+            className="flex items-center gap-2 px-3 py-2 bg-aurora-teal/10 border border-aurora-teal/30 rounded-lg text-aurora-teal font-medium font-mono text-xs hover:bg-aurora-teal/20 hover:shadow-[0_0_12px_rgba(141,136,229,0.15)] transition-all duration-300"
             title={t('grid.view_fullscreen')}
           >
             <span>{t('grid.view_history')}</span>

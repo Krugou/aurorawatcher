@@ -19,7 +19,7 @@ import { Skeleton } from './Skeleton';
 const AURORA_DATA =
   'https://cdn.fmi.fi/weather-observations/products/magnetic-disturbance-observations/map-latest-fi.png';
 const FEED_COLORS = {
-  QUIET: '#D7D7D7',
+  QUIET: '#d4d7e6',
   LOW: '#66CCEE',
   MODERATE: '#228833',
   HIGH: '#EE6677',
@@ -295,7 +295,7 @@ export const AuroraMap = ({ timestamp }: AuroraMapProps) => {
             }}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-2 bg-aurora-teal/10 text-aurora-teal border border-aurora-teal/30 px-4 py-2 font-medium font-mono rounded-lg hover:bg-aurora-teal/20 hover:shadow-[0_0_15px_rgba(0,212,170,0.15)] transition-all duration-300 text-sm"
+            className="inline-flex items-center gap-2 bg-aurora-teal/10 text-aurora-teal border border-aurora-teal/30 px-4 py-2 font-medium font-mono rounded-lg hover:bg-aurora-teal/20 hover:shadow-[0_0_15px_rgba(141,136,229,0.15)] transition-all duration-300 text-sm"
           >
             {t('map.linkText')}
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">

@@ -38,7 +38,7 @@ export const FullscreenView = ({ loc, allLocations, historyId }: FullscreenViewP
 
   return (
     <div
-      className="fixed inset-0 bg-[#0a0a0f] flex items-center justify-center overflow-hidden z-50 camera-swipe-surface"
+      className="fixed inset-0 bg-[#06091e] flex items-center justify-center overflow-hidden z-50 camera-swipe-surface"
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
     >
@@ -73,7 +73,7 @@ export const FullscreenView = ({ loc, allLocations, historyId }: FullscreenViewP
         </svg>
       </a>
 
-      <div className="w-full h-full flex flex-col md:flex-row items-center justify-center relative bg-[#0a0a0f]">
+      <div className="w-full h-full flex flex-col md:flex-row items-center justify-center relative bg-[#06091e]">
         {/* Prev Button */}
         <a
           href={`?cam=${prevId}`}

@@ -13,10 +13,10 @@ export interface ShareCardContent {
 }
 
 const ACCENTS: Record<VerdictLevel, string> = {
-  go: '#00d4aa',
+  go: '#8d88e5',
   maybe: '#3b82f6',
   wait: '#a78bfa',
-  nogo: '#9ca3af',
+  nogo: '#9ca2bd',
   daylight: '#fbbf24',
 };
 
@@ -46,8 +46,8 @@ export const drawShareCard = (canvas: HTMLCanvasElement, content: ShareCardConte
   const accent = ACCENTS[content.level];
 
   const background = ctx.createLinearGradient(0, 0, size, size);
-  background.addColorStop(0, '#0a0a0f');
-  background.addColorStop(1, '#10141f');
+  background.addColorStop(0, '#06091e');
+  background.addColorStop(1, '#0d1425');
   ctx.fillStyle = background;
   ctx.fillRect(0, 0, size, size);
 

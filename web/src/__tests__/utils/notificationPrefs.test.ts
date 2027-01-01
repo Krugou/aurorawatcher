@@ -10,7 +10,7 @@ import {
 const statuses: StationStatus[] = [
   { name: 'Kevo', color: '#EE6677', status: 'HIGH' },
   { name: 'Ivalo', color: '#CCBB44', status: 'MODERATE' },
-  { name: 'Nurmijärvi', color: '#D7D7D7', status: 'QUIET' },
+  { name: 'Nurmijärvi', color: '#d4d7e6', status: 'QUIET' },
 ];
 
 describe('notificationPrefs', () => {

@@ -34,7 +34,7 @@ export const STATION_COORDINATES: Record<string, Coords> = {
 
 // FMI Map Colors to Meaning
 const STATUS_COLORS = [
-  { r: 215, g: 215, b: 215, status: 'QUIET', color: '#D7D7D7' }, // Grey
+  { r: 215, g: 215, b: 215, status: 'QUIET', color: '#d4d7e6' }, // Grey
   { r: 102, g: 204, b: 238, status: 'LOW', color: '#66CCEE' }, // Light Blue
   { r: 34, g: 136, b: 51, status: 'MODERATE', color: '#228833' }, // Green
   { r: 204, g: 187, b: 68, status: 'MODERATE', color: '#CCBB44' }, // Yellow
@@ -154,7 +154,7 @@ export const scanStationPixels = (
     } else {
       results.push({
         name,
-        color: '#333',
+        color: '#2a3151',
         status: 'UNKNOWN',
       });
     }

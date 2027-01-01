@@ -267,7 +267,7 @@ export const HistorySlider = ({ camId, currentImageUrl }: HistorySliderProps) =>
                 if (isLive) setCurrentIndex(0); // Restart if at end
                 setIsPlaying(!isPlaying);
               }}
-              className="w-12 h-12 flex items-center justify-center rounded-lg bg-aurora-teal/10 border border-aurora-teal/30 text-aurora-teal hover:bg-aurora-teal/20 hover:shadow-[0_0_12px_rgba(0,212,170,0.2)] transition-all duration-300 shrink-0"
+              className="w-12 h-12 flex items-center justify-center rounded-lg bg-aurora-teal/10 border border-aurora-teal/30 text-aurora-teal hover:bg-aurora-teal/20 hover:shadow-[0_0_12px_rgba(141,136,229,0.2)] transition-all duration-300 shrink-0"
               title={isPlaying ? t('history.pause') : t('history.play')}
             >
               {isPlaying ? (
@@ -292,7 +292,7 @@ export const HistorySlider = ({ camId, currentImageUrl }: HistorySliderProps) =>
                 setIsPlaying(false);
                 setCurrentIndex(parseInt(e.target.value));
               }}
-              className="flex-1 h-2 bg-white/10 appearance-none rounded-full [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:w-4 [&::-webkit-slider-thumb]:h-4 [&::-webkit-slider-thumb]:bg-aurora-teal [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:cursor-pointer [&::-webkit-slider-thumb]:shadow-[0_0_8px_rgba(0,212,170,0.4)]"
+              className="flex-1 h-2 bg-white/10 appearance-none rounded-full [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:w-4 [&::-webkit-slider-thumb]:h-4 [&::-webkit-slider-thumb]:bg-aurora-teal [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:cursor-pointer [&::-webkit-slider-thumb]:shadow-[0_0_8px_rgba(141,136,229,0.4)]"
             />
 
             <span className="text-xs text-white/65 font-mono w-10 text-left hidden sm:block">

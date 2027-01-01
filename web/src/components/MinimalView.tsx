@@ -66,7 +66,7 @@ export const MinimalView = ({ locations, timestamp, onBack }: MinimalViewProps) 
   const showCams = isActive || forceCams;
 
   return (
-    <div className="min-h-screen bg-[#0a0a0f] text-white p-4 flex flex-col gap-4 max-w-3xl mx-auto">
+    <div className="min-h-screen bg-[#06091e] text-white p-4 flex flex-col gap-4 max-w-3xl mx-auto">
       <button
         type="button"
         onClick={() => {

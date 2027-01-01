@@ -17,7 +17,7 @@ import { DataFreshness, DataStatus } from './DataStatus';
 import { Skeleton } from './Skeleton';
 
 const STATUS_COLOR: Record<DisturbanceStatus, string> = {
-  QUIET: '#9ca3af',
+  QUIET: '#9ca2bd',
   LOW: '#66CCEE',
   MODERATE: '#22c55e',
   HIGH: '#EE6677',
@@ -65,8 +65,8 @@ const StationChart = ({ series }: { series: StationSeries }) => {
               domain={['dataMin', 'dataMax']}
               tickFormatter={formatTime}
               tickCount={4}
-              stroke="#444"
-              tick={{ fill: '#888', fontFamily: 'monospace', fontSize: 9 }}
+              stroke="#3b4263"
+              tick={{ fill: '#8087a6', fontFamily: 'monospace', fontSize: 9 }}
             />
             <YAxis
               width={32}
@@ -74,12 +74,12 @@ const StationChart = ({ series }: { series: StationSeries }) => {
                 0,
                 (max: number) => Math.max(DISTURBANCE_THRESHOLDS.moderate, Math.ceil(max)),
               ]}
-              stroke="#444"
-              tick={{ fill: '#888', fontFamily: 'monospace', fontSize: 9 }}
+              stroke="#3b4263"
+              tick={{ fill: '#8087a6', fontFamily: 'monospace', fontSize: 9 }}
             />
             <ReferenceLine
               y={DISTURBANCE_THRESHOLDS.moderate}
-              stroke="#555"
+              stroke="#4c5375"
               strokeDasharray="3 3"
             />
             <Tooltip

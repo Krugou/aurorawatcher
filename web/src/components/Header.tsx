@@ -22,7 +22,7 @@ export const Header = () => {
 
   return (
     <header className="text-center relative mb-8 neo-panel">
-      <div className="relative overflow-hidden bg-[#10151a] border-b-2 border-aurora-teal p-8 group">
+      <div className="relative overflow-hidden bg-[#0d1425] border-b-2 border-aurora-teal p-8 group">
         <div className="absolute top-0 left-0 w-full h-1 bg-aurora-teal" />
 
         <div className="relative z-10">
@@ -32,7 +32,7 @@ export const Header = () => {
           >
             {t('app.title')}
           </h1>
-          <div className="inline-block bg-[#07090c] text-white px-5 py-1.5 font-mono text-sm uppercase font-bold tracking-widest border-2 border-white">
+          <div className="inline-block bg-[#06091e] text-white px-5 py-1.5 font-mono text-sm uppercase font-bold tracking-widest border-2 border-white">
             {t('header.subtitle')}
           </div>
         </div>

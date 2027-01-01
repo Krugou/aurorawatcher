@@ -80,7 +80,7 @@ describe('MinimalView', () => {
     mocks.kp = 0;
     mocks.bz = 3;
     mocks.speed = 300;
-    mocks.statuses = [{ name: 'Kevo', color: '#D7D7D7', status: 'QUIET' }];
+    mocks.statuses = [{ name: 'Kevo', color: '#d4d7e6', status: 'QUIET' }];
     const { container } = render(
       React.createElement(MinimalView, { locations: mockLocations, timestamp: 1 }),
     );

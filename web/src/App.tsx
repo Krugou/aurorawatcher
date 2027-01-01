@@ -130,7 +130,7 @@ const AppContent = () => {
 
   if (mode === 'minimal') {
     return (
-      <div className="min-h-screen bg-[#0a0a0f]">
+      <div className="min-h-screen bg-[#06091e]">
         <MinimalView
           locations={LOCATIONS}
           timestamp={timestamp}
@@ -144,7 +144,7 @@ const AppContent = () => {
 
   // Oletusnäkymä (Työpöytä/Mobiili)
   return (
-    <div className="neo-app min-h-screen bg-[#0a0a0f] text-white/90 font-sans flex flex-col items-center transition-colors duration-500 pb-24 md:pb-0">
+    <div className="neo-app min-h-screen bg-[#06091e] text-white/90 font-sans flex flex-col items-center transition-colors duration-500 pb-24 md:pb-0">
       {/* Ambient aurora background effect */}
       <div className="fixed inset-0 pointer-events-none overflow-hidden z-0">
         <div className="absolute top-0 left-1/4 w-[600px] h-[600px] bg-aurora-teal/[0.03] rounded-full blur-[150px] animate-aurora-pulse" />
@@ -193,7 +193,7 @@ const AppContent = () => {
           {/* International Webcams */}
           <div className="mt-8 pt-8 border-t border-white/[0.06]">
             <h3 className="text-lg font-sans font-bold uppercase mb-4 text-white/80 flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-aurora-teal shadow-[0_0_8px_rgba(0,212,170,0.5)] animate-pulse" />
+              <span className="w-2 h-2 rounded-full bg-aurora-teal shadow-[0_0_8px_rgba(141,136,229,0.5)] animate-pulse" />
               {t('webcams.title')}
             </h3>
             <WebcamGrid />

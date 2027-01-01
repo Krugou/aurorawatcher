@@ -112,18 +112,18 @@ export const MagnetometerGraph = ({
             <XAxis
               dataKey="timestamp"
               tickFormatter={formatTime}
-              stroke="#444"
-              tick={{ fill: '#888', fontFamily: 'monospace', fontSize: 10 }}
+              stroke="#3b4263"
+              tick={{ fill: '#8087a6', fontFamily: 'monospace', fontSize: 10 }}
             />
             <YAxis
               domain={['auto', 'auto']}
-              stroke="#444"
-              tick={{ fill: '#888', fontFamily: 'monospace', fontSize: 10 }}
+              stroke="#3b4263"
+              tick={{ fill: '#8087a6', fontFamily: 'monospace', fontSize: 10 }}
               label={{
                 value: t('common.unit_mag'),
                 angle: -90,
                 position: 'insideLeft',
-                fill: '#888',
+                fill: '#8087a6',
                 fontFamily: 'monospace',
               }}
             />
@@ -134,9 +134,9 @@ export const MagnetometerGraph = ({
                 borderRadius: '12px',
                 border: '1px solid rgba(255,255,255,0.1)',
                 padding: '10px',
-                boxShadow: '0 0 20px rgba(0, 212, 170, 0.1)',
+                boxShadow: '0 0 20px rgba(141, 136, 229, 0.1)',
               }}
-              itemStyle={{ color: '#00d4aa', fontFamily: 'monospace' }}
+              itemStyle={{ color: '#8d88e5', fontFamily: 'monospace' }}
               labelStyle={{
                 color: '#fff',
                 fontWeight: 'bold',
@@ -147,17 +147,17 @@ export const MagnetometerGraph = ({
             />
             <ReferenceLine
               y={50000}
-              label={{ value: t('graphs.quiet'), fill: '#555', fontFamily: 'monospace' }}
-              stroke="#333"
+              label={{ value: t('graphs.quiet'), fill: '#4c5375', fontFamily: 'monospace' }}
+              stroke="#2a3151"
               strokeDasharray="4 4"
             />
             <Line
               type="step"
               dataKey="intensity"
-              stroke="#00d4aa"
+              stroke="#8d88e5"
               strokeWidth={3}
               dot={false}
-              activeDot={{ r: 6, fill: '#00d4aa', stroke: '#0a0a0f', strokeWidth: 2 }}
+              activeDot={{ r: 6, fill: '#8d88e5', stroke: '#06091e', strokeWidth: 2 }}
             />
           </LineChart>
         </ResponsiveContainer>

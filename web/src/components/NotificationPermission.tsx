@@ -161,7 +161,7 @@ export const NotificationPermission = ({ savedStation }: NotificationPermissionP
     <button
       onClick={requestPermission}
       disabled={isRegistering}
-      className="w-full p-4 rounded-xl bg-gradient-to-r from-aurora-teal to-aurora-blue text-white hover:shadow-[0_0_25px_rgba(0,212,170,0.3)] transition-all duration-300 disabled:opacity-50"
+      className="w-full p-4 rounded-xl bg-gradient-to-r from-aurora-teal to-aurora-blue text-white hover:shadow-[0_0_25px_rgba(141,136,229,0.3)] transition-all duration-300 disabled:opacity-50"
     >
       <div className="flex items-center justify-center gap-3">
         <span className="text-2xl">🔔</span>

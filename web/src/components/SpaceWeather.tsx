@@ -52,7 +52,7 @@ export const SpaceWeather = () => {
         {/* Bz */}
         <div className="neo-card p-4 transition-all duration-300 group">
           <p className="text-xs font-mono font-medium uppercase tracking-widest text-aurora-teal mb-2 flex items-center gap-1.5">
-            <span className="w-1.5 h-1.5 rounded-full bg-aurora-teal shadow-[0_0_6px_rgba(0,212,170,0.5)] animate-pulse" />
+            <span className="w-1.5 h-1.5 rounded-full bg-aurora-teal shadow-[0_0_6px_rgba(141,136,229,0.5)] animate-pulse" />
             {t('space_weather.bz')}
           </p>
           <div className="flex items-baseline gap-1 mt-2">

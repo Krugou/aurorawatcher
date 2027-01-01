@@ -1,47 +1,49 @@
 @import 'tailwindcss';
+@import 'krugou-style/fonts.css';
+@import 'krugou-style/tokens.css';
 
 @theme {
   /* Aurora Cinematic Palette */
-  --color-aurora-teal: #00d4aa;
+  --color-aurora-teal: var(--kg-indigo-400);
   --color-aurora-blue: #3b82f6;
   --color-aurora-cyan: #22d3ee;
   --color-aurora-violet: #8b5cf6;
-  --color-aurora-glow: #00ffaa;
+  --color-aurora-glow: var(--kg-indigo-300);
   --color-aurora-rose: #f43f5e;
 
   /* Legacy color aliases for gradual migration */
-  --color-neo-green: #00d4aa;
-  --color-neo-mint: #00d4aa;
+  --color-neo-green: var(--kg-indigo-400);
+  --color-neo-mint: var(--kg-indigo-400);
   --color-neo-yellow: #f59e0b;
   --color-neo-blue: #3b82f6;
   --color-neo-pink: #f43f5e;
   --color-neo-orange: #8b5cf6;
 
   /* Typography */
-  --font-sans: 'Mona Sans', system-ui, sans-serif;
+  --font-sans: var(--kg-font-sans);
   --font-mono: 'JetBrains Mono', 'Roboto Mono', monospace;
 
   /* Cinematic Shadows */
-  --shadow-glow: 0 0 20px rgba(0, 212, 170, 0.15);
-  --shadow-glow-lg: 0 0 40px rgba(0, 212, 170, 0.2);
-  --shadow-glow-sm: 0 0 10px rgba(0, 212, 170, 0.1);
+  --shadow-glow: 0 0 20px rgba(141, 136, 229, 0.15);
+  --shadow-glow-lg: 0 0 40px rgba(141, 136, 229, 0.2);
+  --shadow-glow-sm: 0 0 10px rgba(141, 136, 229, 0.1);
   --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.3);
 
   /* Legacy shadow aliases (to avoid build errors during migration) */
-  --shadow-neo: 0 0 20px rgba(0, 212, 170, 0.15);
-  --shadow-neo-sm: 0 0 10px rgba(0, 212, 170, 0.1);
-  --shadow-neo-lg: 0 0 40px rgba(0, 212, 170, 0.2);
-  --shadow-neo-dark: 0 0 20px rgba(0, 212, 170, 0.15);
-  --shadow-neo-sm-dark: 0 0 10px rgba(0, 212, 170, 0.1);
+  --shadow-neo: 0 0 20px rgba(141, 136, 229, 0.15);
+  --shadow-neo-sm: 0 0 10px rgba(141, 136, 229, 0.1);
+  --shadow-neo-lg: 0 0 40px rgba(141, 136, 229, 0.2);
+  --shadow-neo-dark: 0 0 20px rgba(141, 136, 229, 0.15);
+  --shadow-neo-sm-dark: 0 0 10px rgba(141, 136, 229, 0.1);
 }
 
 :root {
-  font-family: 'Mona Sans', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-family: var(--kg-font-sans);
   line-height: 1.5;
   font-weight: 400;
 
   color-scheme: light;
-  color: #17202a;
+  color: color-mix(in srgb, var(--kg-ink-700) 9%, var(--kg-ink-800));
   background-color: #f8fafc;
 
   font-synthesis: none;
@@ -52,13 +54,13 @@
 
 :root.dark {
   color-scheme: dark;
-  color: #e0e0e8;
-  background-color: #0a0a0f;
+  color: color-mix(in srgb, var(--kg-ink-100) 59%, var(--kg-ink-200));
+  background-color: var(--kg-ink-950);
 }
 
 :root.light {
   color-scheme: light;
-  color: #17202a;
+  color: color-mix(in srgb, var(--kg-ink-700) 9%, var(--kg-ink-800));
   background-color: #f8fafc;
 }
 
@@ -163,32 +165,32 @@ button:active {
 /* Aurora glow text */
 .text-glow {
   text-shadow:
-    0 0 20px rgba(0, 212, 170, 0.5),
-    0 0 40px rgba(0, 212, 170, 0.2);
+    0 0 20px rgba(141, 136, 229, 0.5),
+    0 0 40px rgba(141, 136, 229, 0.2);
 }
 
 /* Aurora-brutalist dashboard surfaces */
 .neo-panel {
   border: 2px solid rgba(226, 255, 248, 0.75);
   border-radius: 0.75rem;
-  background: #11161b;
+  background: color-mix(in srgb, var(--kg-ink-800) 21%, var(--kg-ink-900));
   box-shadow:
     5px 5px 0 #000,
-    8px 8px 0 rgba(0, 212, 170, 0.5);
+    8px 8px 0 rgba(141, 136, 229, 0.5);
 }
 
 .neo-section-trigger {
-  background: #141b21;
-  border-bottom: 3px solid #00d4aa;
+  background: color-mix(in srgb, var(--kg-ink-800) 67%, var(--kg-ink-900));
+  border-bottom: 3px solid var(--kg-indigo-400);
 }
 
 .neo-card {
   border: 2px solid rgba(255, 255, 255, 0.72);
   border-radius: 0.6rem;
-  background: #11161b;
+  background: color-mix(in srgb, var(--kg-ink-800) 21%, var(--kg-ink-900));
   box-shadow:
     4px 4px 0 #000,
-    7px 7px 0 rgba(0, 212, 170, 0.45);
+    7px 7px 0 rgba(141, 136, 229, 0.45);
 }
 
 .neo-app button:not(:disabled) {
@@ -202,7 +204,7 @@ button:active {
 
 .neo-app button:hover:not(:disabled) {
   color: #050807;
-  background-color: #00d4aa;
+  background-color: var(--kg-indigo-400);
   border-color: #fff;
 }
 
@@ -226,14 +228,14 @@ button:active {
   border: 2px solid #fff;
   border-radius: 0.4rem;
   padding: 0.45rem 0.65rem;
-  background: #10151a;
+  background: color-mix(in srgb, var(--kg-ink-800) 11%, var(--kg-ink-900));
   color: #fff;
   font:
     700 0.75rem 'JetBrains Mono',
     monospace;
   box-shadow:
     3px 3px 0 #000,
-    4px 4px 0 #00d4aa;
+    4px 4px 0 var(--kg-indigo-400);
 }
 
 .control-button > span[aria-hidden='true'] {
@@ -248,10 +250,10 @@ button:active {
 }
 
 .status-led-online {
-  background: #00d4aa;
+  background: var(--kg-indigo-400);
   box-shadow:
     0 0 0 2px #000,
-    0 0 9px #00d4aa;
+    0 0 9px var(--kg-indigo-400);
 }
 
 .status-led-offline {
@@ -275,7 +277,7 @@ button:active {
 
 .raw-data-details {
   border: 2px solid rgba(255, 255, 255, 0.55);
-  background: #080b0e;
+  background: var(--kg-ink-950);
   color: #fff;
   font:
     0.75rem 'JetBrains Mono',
@@ -294,7 +296,7 @@ button:active {
   border-top: 1px solid #fff;
   margin: 0;
   padding: 0.8rem;
-  color: #e5fff8;
+  color: var(--kg-ink-50);
   white-space: pre-wrap;
 }
 
@@ -323,7 +325,7 @@ button:active {
   font:
     0.75rem/1.5 'JetBrains Mono',
     monospace;
-  box-shadow: 4px 4px 0 #00d4aa;
+  box-shadow: 4px 4px 0 var(--kg-indigo-400);
 }
 
 .install-error {
@@ -359,7 +361,7 @@ button:active {
 }
 
 .glitch-heading.is-glitching::before {
-  color: #00d4aa;
+  color: var(--kg-indigo-400);
   clip-path: inset(0 0 68% 0);
   animation: glitch-slice 1.8s steps(2, end) infinite;
 }
@@ -404,7 +406,7 @@ button:active {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 0.35rem;
     border-top: 2px solid #fff;
-    background: #07090c;
+    background: var(--kg-ink-950);
     padding: 0.45rem 0.75rem max(0.55rem, env(safe-area-inset-bottom));
   }
 
@@ -416,7 +418,7 @@ button:active {
     gap: 0.15rem;
     min-height: 3.25rem;
     border: 1px solid rgba(255, 255, 255, 0.6);
-    background: #11161b;
+    background: color-mix(in srgb, var(--kg-ink-800) 21%, var(--kg-ink-900));
     color: #fff;
     font:
       700 0.68rem 'JetBrains Mono',
@@ -489,4 +491,51 @@ html.high-contrast #root :is(button, a, input, select, summary):focus-visible {
   .glitch-heading::after {
     animation: none !important;
   }
+}
+
+@theme {
+  --color-slate-50: var(--kg-ink-50);
+  --color-slate-100: var(--kg-ink-100);
+  --color-slate-200: var(--kg-ink-200);
+  --color-slate-300: var(--kg-ink-300);
+  --color-slate-400: var(--kg-ink-400);
+  --color-slate-500: var(--kg-ink-500);
+  --color-slate-600: var(--kg-ink-600);
+  --color-slate-700: var(--kg-ink-700);
+  --color-slate-800: var(--kg-ink-800);
+  --color-slate-900: var(--kg-ink-900);
+  --color-slate-950: var(--kg-ink-950);
+  --color-gray-50: var(--kg-ink-50);
+  --color-gray-100: var(--kg-ink-100);
+  --color-gray-200: var(--kg-ink-200);
+  --color-gray-300: var(--kg-ink-300);
+  --color-gray-400: var(--kg-ink-400);
+  --color-gray-500: var(--kg-ink-500);
+  --color-gray-600: var(--kg-ink-600);
+  --color-gray-700: var(--kg-ink-700);
+  --color-gray-800: var(--kg-ink-800);
+  --color-gray-900: var(--kg-ink-900);
+  --color-gray-950: var(--kg-ink-950);
+  --color-violet-50: var(--kg-indigo-50);
+  --color-violet-100: var(--kg-indigo-100);
+  --color-violet-200: var(--kg-indigo-200);
+  --color-violet-300: var(--kg-indigo-300);
+  --color-violet-400: var(--kg-indigo-400);
+  --color-violet-500: var(--kg-indigo-500);
+  --color-violet-600: var(--kg-indigo-600);
+  --color-violet-700: var(--kg-indigo-700);
+  --color-violet-800: var(--kg-indigo-800);
+  --color-violet-900: var(--kg-indigo-900);
+  --color-violet-950: var(--kg-indigo-950);
+  --color-blue-50: var(--kg-indigo-50);
+  --color-blue-100: var(--kg-indigo-100);
+  --color-blue-200: var(--kg-indigo-200);
+  --color-blue-300: var(--kg-indigo-300);
+  --color-blue-400: var(--kg-indigo-400);
+  --color-blue-500: var(--kg-indigo-500);
+  --color-blue-600: var(--kg-indigo-600);
+  --color-blue-700: var(--kg-indigo-700);
+  --color-blue-800: var(--kg-indigo-800);
+  --color-blue-900: var(--kg-indigo-900);
+  --color-blue-950: var(--kg-indigo-950);
 }

@@ -124,7 +124,7 @@ describe('scanStationStatuses', () => {
     // All stations should be QUIET with grey background
     results.forEach((r) => {
       expect(r.status).toBe('QUIET');
-      expect(r.color).toBe('#D7D7D7');
+      expect(r.color).toBe('#d4d7e6');
     });
   });
 
