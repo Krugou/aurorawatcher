@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798769107554,
+  "lastUpdated": 1798770151432,
   "entries": [
     {
       "timestamp": 1796252400000,
@@ -41429,6 +41429,12 @@
       "timestamp": 1798768800000,
       "camId": "auroraData",
       "filename": "history/auroraData_20270101_0200.webp",
+      "cloudScore": 0
+    },
+    {
+      "timestamp": 1798769700000,
+      "camId": "auroraData",
+      "filename": "history/auroraData_20270101_0215.webp",
       "cloudScore": 0
     }
   ]
